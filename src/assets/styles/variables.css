@@ -1,0 +1,108 @@
+:root {
+  /* 主题色彩 */
+  --primary-color: #2563eb;
+  --primary-hover: #1d4ed8;
+  --secondary-color: #f1f5f9;
+  --secondary-hover: #e2e8f0;
+  
+  /* 背景色 */
+  --bg-color: #ffffff;
+  --sidebar-bg: #f8fafc;
+  --chat-bg: #ffffff;
+  --message-bg-user: #2563eb;
+  --message-bg-assistant: #f1f5f9;
+  --input-bg: #ffffff;
+  
+  /* 文本色 */
+  --text-color: #1f2937;
+  --text-muted: #6b7280;
+  --text-light: #9ca3af;
+  --text-white: #ffffff;
+  
+  /* 边框色 */
+  --border-color: #e5e7eb;
+  --border-light: #f3f4f6;
+  --border-dark: #d1d5db;
+  
+  /* 交互色 */
+  --hover-color: #f3f4f6;
+  --active-color: #e5e7eb;
+  --focus-color: #dbeafe;
+  
+  /* 状态色 */
+  --success-color: #10b981;
+  --warning-color: #f59e0b;
+  --error-color: #ef4444;
+  --info-color: #3b82f6;
+  
+  /* 滚动条 */
+  --scrollbar-track: #f1f1f1;
+  --scrollbar-thumb: #c1c1c1;
+  --scrollbar-thumb-hover: #a1a1a1;
+  
+  /* 阴影 */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  
+  /* 工具提示 */
+  --tooltip-bg: #374151;
+  --tooltip-text: #ffffff;
+  
+  /* 动画 */
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.2s ease;
+  --transition-slow: 0.3s ease;
+  
+  /* 尺寸 */
+  --sidebar-width: 280px;
+  --header-height: 60px;
+  --border-radius: 8px;
+  --border-radius-sm: 4px;
+  --border-radius-lg: 12px;
+}
+
+/* 深色主题 */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-color: #111827;
+    --sidebar-bg: #1f2937;
+    --chat-bg: #111827;
+    --message-bg-user: #2563eb;
+    --message-bg-assistant: #374151;
+    --input-bg: #1f2937;
+    
+    --text-color: #f9fafb;
+    --text-muted: #9ca3af;
+    --text-light: #6b7280;
+    
+    --border-color: #374151;
+    --border-light: #4b5563;
+    --border-dark: #6b7280;
+    
+    --hover-color: #374151;
+    --active-color: #4b5563;
+    --focus-color: #1e40af;
+    
+    --scrollbar-track: #374151;
+    --scrollbar-thumb: #6b7280;
+    --scrollbar-thumb-hover: #9ca3af;
+  }
+}
+
+/* 可选的明亮主题切换类 */
+.theme-light {
+  --bg-color: #ffffff;
+  --sidebar-bg: #f8fafc;
+  --chat-bg: #ffffff;
+  --text-color: #1f2937;
+  --border-color: #e5e7eb;
+}
+
+.theme-dark {
+  --bg-color: #111827;
+  --sidebar-bg: #1f2937;
+  --chat-bg: #111827;
+  --text-color: #f9fafb;
+  --border-color: #374151;
+}
